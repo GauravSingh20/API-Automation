@@ -1,0 +1,17 @@
+{
+  "dev": {
+    "baseUrl": "https://jsonplaceholder.typicode.com"
+  },
+  "stage": {
+    "baseUrl": "https://reqres.in/api",
+    "authUrl": "https://reqres.in/api/login",
+    "clientId": "stage-client",
+    "clientSecret": "stage-secret"
+  },
+  "prod": {
+    "baseUrl": "https://api.yourcompany.com",
+    "authUrl": "https://auth.yourcompany.com/oauth/token",
+    "clientId": "prod-client",
+    "clientSecret": "prod-secret"
+  }
+}

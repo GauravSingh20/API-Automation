@@ -1,0 +1,31 @@
+{
+  "name": "apiautomation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "rm -rf mochawesome-report && mocha -r ts-node/register test/**/*.spec.ts --reporter mochawesome",
+    "report:open": "open mochawesome-report/mochawesome.html"
+  },
+  "keywords": [],
+  "author": "Gaurav Singh",
+  "license": "ISC",
+  "description": "API Automation framework with Mocha, Chai, TypeScript, and Mochawesome reporting",
+  "devDependencies": {
+    "@types/chai": "^5.2.2",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.0.10",
+    "@types/request-promise": "^4.1.51",
+    "@types/sinon": "^17.0.4",
+    "@types/uuid": "^10.0.0",
+    "chai": "^5.2.1",
+    "mocha": "^11.7.1",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^4.3.0",
+    "mochawesome-report-generator": "^6.2.0",
+    "request": "^2.88.2",
+    "request-promise": "^4.2.6",
+    "sinon": "^21.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
